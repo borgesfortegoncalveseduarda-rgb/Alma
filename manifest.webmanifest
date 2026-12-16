@@ -1,0 +1,10 @@
+{
+  "name": "Lifa — Seu telefone da DR",
+  "short_name": "Lifa",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "description": "Seu telefone virtual para organizar realidades desejadas.",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
